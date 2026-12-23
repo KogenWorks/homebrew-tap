@@ -5,7 +5,7 @@ Homebrew tap for Kogen, a tool that runs on macOS arm64 and Linux x86-64.
 ## Install
 
 ```
-brew trust kogenai/tap && brew install kogenai/tap/kogen
+brew trust kogenworks/tap && brew install kogenworks/tap/kogen
 ```
 
 Homebrew 7 does not load formulae from third-party taps until the tap is trusted.

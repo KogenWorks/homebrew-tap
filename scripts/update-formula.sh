@@ -1,4 +1,4 @@
-# Contract kogen/release-archive: archives at https://github.com/KogenAI/kogen/releases/download/<version>/kogen-<version>-<os>-<arch>.tar.gz, checksums in SHA256SUMS, one line "<sha256>  kogen-<version>-<os>-<arch>.tar.gz" per archive.
+# Contract kogen/release-archive: archives at https://github.com/KogenWorks/kogen/releases/download/<version>/kogen-<version>-<os>-<arch>.tar.gz, checksums in SHA256SUMS, one line "<sha256>  kogen-<version>-<os>-<arch>.tar.gz" per archive.
 # Usage: sh scripts/update-formula.sh <version> <sha256-arm64> <sha256-linux-amd64>
 # <version> is the release tag (for example v0.2.0-dev.0123abcd); the checksums are the SHA256SUMS
 # lines of the darwin-arm64 and linux-x86_64 archives. Rewrites Formula/kogen.rb in place.
@@ -15,7 +15,7 @@ trap 'rm -f "$tmp"' EXIT
 
 awk -v tag="$1" -v arm64="$2" -v amd64="$3" '
   BEGIN {
-    base = "https://github.com/KogenAI/kogen/releases/download/" tag "/kogen-" tag "-"
+    base = "https://github.com/KogenWorks/kogen/releases/download/" tag "/kogen-" tag "-"
     ver = tag
     sub(/^v/, "", ver)
   }

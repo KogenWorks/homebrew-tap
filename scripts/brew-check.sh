@@ -1,5 +1,5 @@
 # Runs the real Homebrew on Formula/kogen.rb of the working tree: style, audit, install and test
-# from a committed temporary copy tapped as kogenai/tap, then removes everything the run added.
+# from a committed temporary copy tapped as kogenworks/tap, then removes everything the run added.
 # Usage (repository root as current directory): sh scripts/brew-check.sh
 HOMEBREW_NO_AUTO_UPDATE=1
 export HOMEBREW_NO_AUTO_UPDATE
@@ -10,8 +10,8 @@ if ! command -v brew >/dev/null 2>&1; then
   export PATH
 fi
 
-tap=kogenai/tap
-formula=kogenai/tap/kogen
+tap=kogenworks/tap
+formula=kogenworks/tap/kogen
 failed=0
 list_ok=0
 trust_ran=0
@@ -54,7 +54,7 @@ run_steps() {
   step copy copy_tree || return 1
   step list snapshot || return 1
   list_ok=1
-  # Only a tap this run created is untapped: a failed tap (for example an existing kogenai/tap) stays.
+  # Only a tap this run created is untapped: a failed tap (for example an existing kogenworks/tap) stays.
   step tap brew tap "$tap" "$tmp/repo" || return 1
   tap_ran=1
   # A Homebrew without a trust subcommand has no untrusted taps: skip trust and untrust there.
