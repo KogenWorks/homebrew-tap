@@ -1,9 +1,9 @@
 class Kogen < Formula
   desc "Takes one requested feature through shaping, building, verifying and committing"
   homepage "https://kogen.dev"
-  url "https://github.com/KogenWorks/kogen/releases/download/v0.1.0-dev.57140989/kogen-v0.1.0-dev.57140989-linux-x86_64.tar.gz"
-  version "0.1.0-dev.57140989"
-  sha256 "ec42418c65f9bedd7c755a75f35ae34fe8742c005eafa73c7a2e19a89b62965f"
+  url "https://github.com/KogenWorks/kogen/releases/download/v0.1.0-dev.fec59ef4/kogen-v0.1.0-dev.fec59ef4-linux-x86_64.tar.gz"
+  version "0.1.0-dev.fec59ef4"
+  sha256 "b07e85470ca0a171e00aaf634733c192776a2b9bd7e810952ca58553974bb773"
   license "Apache-2.0"
 
   depends_on "node"
@@ -12,8 +12,8 @@ class Kogen < Formula
     depends_on arch: :arm64
 
     on_arm do
-      url "https://github.com/KogenWorks/kogen/releases/download/v0.1.0-dev.57140989/kogen-v0.1.0-dev.57140989-darwin-arm64.tar.gz"
-      sha256 "bb0be5db73e519de875985f96e8687f7ac3062eb295d5ee378d1db5b8dd1f61e"
+      url "https://github.com/KogenWorks/kogen/releases/download/v0.1.0-dev.fec59ef4/kogen-v0.1.0-dev.fec59ef4-darwin-arm64.tar.gz"
+      sha256 "00525fbc580746d23805ac55b1d4299c0d06940d8aa2944b2cc96845e7c5da0c"
     end
   end
 
